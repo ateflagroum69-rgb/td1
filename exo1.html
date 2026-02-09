@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/yolo.css" />
+  </head>
+  <body>
+    <header><h1>Type formulaire</h1></header>
+    <main>
+      <h2>coordonnees</h2>
+      <form>
+        <label for="name">nom:</label>
+        <input type="text" id="name" name="name" /><br /><br />
+        <div>
+          <label for="nickname">prénom:</label>
+          <input type="texte" id="nickname" name="name" /><br /><br />
+        </div>
+        <label for="documentation">je désire une documentation:</label>
+        <input
+          type="checkbox"
+          id="documentation"
+          name="oui"
+          min="1"
+          max="100"
+        /><br /><br />
+        <div>
+          <label for="pays">pays:</label>
+          <select name="pays" id="pays">
+            <option value="france">france</option>
+            <option value="angleterre">angleterre</option>
+            <option value="espagne">espagne</option>
+            <option value="italie">italie</option>
+            <option value="algerie">algerie</option>
+            <option value="tunisie">tunisie</option>
+            <option value="maroc">maroc</option>
+            <option value="egypte">egypte</option>
+          </select>
+        </div>
+    
+    <br /><br />
+
+        <div>
+            <label for="gender">sexe</label>
+            <input type="radio" id="masculin" name="gender" value="masculin">Masculin</input>
+            <input type="radio" id="feminin" name="gender" value="feminin">Feminin</input> 
+            <label for="feminin"></label>
+        </div>
+       <section>
+        <div>
+        <h2>Domaine d'activité</h2>
+        <p>vous pouvez en choisir plus qu'un....</p>
+        <input type="checkbox" id="pedagogie"</input>
+        <label for="pedagogie">pédagogie</label><br>
+        <input type="checkbox" id="psyco"</input>  
+        <label for="psyco">psycologie</label><br>
+        <input type="checkbox" id="info"</input>
+        <label for="info">informatique</label><br>
+        <input type="checkbox" id="autre"</input>
+        <label for="autre">autre</label><br><br>
+       </div>
+<div>
+    <h3>comentaires</h3>
+    <p>activités ou intérèts</p>
+    <textarea name="aria" id="106"></textarea>
+    <div> 
+        <button type="submit">envoyer</button>
+        <button type="reset">annuler</button>
+    </div>
+</div>
+       </section>
+        </div>
+      </form>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
